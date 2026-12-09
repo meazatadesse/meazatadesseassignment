@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dessie (ደሴ) - My Hometown</title>
-  <!-- Link to external CSS file -->
+  <!-- External CSS stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Simple Navigation Bar -->
+  <!-- Navigation Bar -->
   <header>
     <div class="container nav-container">
-      <div class="site-title">Dessie (ደሴ)</div>
+      <a href="#home" class="site-title">Dessie <span>(ደሴ)</span></a>
       <nav>
         <ul>
           <li><a href="#home">Home</a></li>
@@ -26,148 +26,202 @@
     </div>
   </header>
 
-  <!-- Hero Section with Background Image of Dessie -->
+  <!-- Hero Section with Clear Widescreen Photo of Dessie -->
   <section id="home" class="hero">
-    <div class="hero-box">
-      <h1>Welcome to Dessie (ደሴ)</h1>
-      <p>“My Joy” — A peaceful highland town in South Wollo, Amhara Region, Ethiopia.</p>
-      <a href="#about" class="btn">Learn More</a>
+    <div class="hero-overlay">
+      <div class="hero-box">
+        <p class="hero-badge">South Wollo · Amhara Region · Ethiopia</p>
+        <h1>Welcome to Dessie (ደሴ)</h1>
+        <p class="hero-text">
+          “My Joy” — A peaceful highland city nestled among green mountains at 2,370 meters above sea level.
+        </p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-primary">Explore Dessie</a>
+          <a href="#gallery" class="btn btn-outline">View Gallery</a>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Main Website Content -->
-  <main class="container">
+  <!-- Quick City Facts Bar -->
+  <section class="facts-bar">
+    <div class="container facts-grid">
+      <div class="fact-item">
+        <strong>2,370 m</strong>
+        <span>Elevation (A.S.L.)</span>
+      </div>
+      <div class="fact-item">
+        <strong>c. 1883</strong>
+        <span>Founded by Yohannes IV</span>
+      </div>
+      <div class="fact-item">
+        <strong>Woyna Dega</strong>
+        <span>Cool Highland Climate</span>
+      </div>
+      <div class="fact-item">
+        <strong>~400 km</strong>
+        <span>North of Addis Ababa</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main>
 
     <!-- About Dessie Section -->
-    <section id="about" class="section">
-      <h2>About Dessie</h2>
-      <div class="about-flex">
-        <div class="about-text">
-          <p>
-            Dessie (ደሴ), which means “My Joy” in Amharic, is a beautiful highland city located in the South Wollo Zone of the Amhara Region in north-central Ethiopia. It sits about 400 km north of Addis Ababa at an elevation of 2,370 meters above sea level.
-          </p>
-          <p>
-            Originally known as Wäyra Amba, the area was used as a camp by Emperor Tewodros II and formally established as a town by Emperor Yohannes IV around 1882–1883. Later, Ras (later Negus) Mikael made Dessie his capital and helped it grow into a major trade and cultural crossroads for Wollo.
-          </p>
-          <p>
-            Today, Dessie is known for its cool mountain climate, surrounding green hills, busy markets like Säñño Gäbäya and Mugad, and friendly people.
-          </p>
-        </div>
-        <div class="about-image">
-          <img src="images/dessie-piazza.jpg" alt="View of Dessie city center roundabout and buildings">
+    <section id="about" class="section section-white">
+      <div class="container">
+        <h2 class="section-heading">About Dessie</h2>
+        <div class="two-col">
+          <div class="col-text">
+            <h3>History &amp; Geography</h3>
+            <p>
+              Dessie (Amharic: ደሴ, meaning “My Joy”) is a historic highland town in the South Wollo Zone of the Amhara Region, north-central Ethiopia. Served by nearby Kombolcha Airport, it sits at a crossroads linking Addis Ababa with northern Ethiopia.
+            </p>
+            <p>
+              Formerly known as <em>Wäyra Amba</em> and used as a camp by Emperor Tewodros II, Dessie was formally established around 1882–1883 by Emperor Yohannes IV. Later, Ras (later Negus) Mikael Ali made it his regional capital, building his palace at Ayətäyäf and helping the town grow into an important trade center.
+            </p>
+            <p>
+              With rich volcanic soils, temperate mountain air, and lively neighborhoods like Säñño Gäbäya, Mugad, and Hoṭe, Dessie remains the heart of South Wollo today.
+            </p>
+          </div>
+          <div class="col-image">
+            <img src="images/dessie-aerial.jpg" alt="Aerial view of Dessie nestled below green mountain ridges">
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Tourist Attractions Section (Cards) -->
-    <section id="attractions" class="section">
-      <h2>Tourist Attractions</h2>
-      <div class="cards">
+    <section id="attractions" class="section section-tint">
+      <div class="container">
+        <h2 class="section-heading">Tourist Attractions</h2>
+        <p class="section-subtitle">Discover historic landmarks, sacred hilltops, and scenic valleys around Dessie.</p>
 
-        <article class="card">
-          <img src="images/dessie-ayiteyef.jpg" alt="Historic Ayiteyef building in Dessie">
-          <h3>Ayətäyäf Historic Site</h3>
-          <p>
-            Built during the time of Negus Mikael, Ayətäyäf is one of Dessie’s oldest and most important historic landmarks, famous for its stone architecture and royal gatherings.
-          </p>
-        </article>
+        <div class="cards">
+          <article class="card">
+            <img src="images/dessie-ayiteyef.jpg" alt="Historic stone building at Ayiteyef in Dessie">
+            <div class="card-body">
+              <span class="card-tag">Historic Site</span>
+              <h3>Ayətäyäf Palace Site</h3>
+              <p>
+                Built during the rule of Negus Mikael, Ayətäyäf is one of Dessie’s oldest historic landmarks, famous for its stone architecture and grand royal gatherings.
+              </p>
+            </div>
+          </article>
 
-        <article class="card">
-          <img src="images/dessie-hills.jpg" alt="Green mountains surrounding Dessie">
-          <h3>Tosa &amp; Azwa Gäde Hills</h3>
-          <p>
-            Dessie is surrounded by steep green ridges and the Borkäna River valley. Visitors enjoy fresh highland air and wide views of the entire city from the surrounding hillsides.
-          </p>
-        </article>
+          <article class="card">
+            <img src="images/dessie-hills.jpg" alt="Green mountain peaks and valley around Dessie">
+            <div class="card-body">
+              <span class="card-tag">Nature &amp; Views</span>
+              <h3>Tosa &amp; Azwa Gäde Hills</h3>
+              <p>
+                Surrounded by dramatic green escarpments and the Borkäna River valley, Dessie’s hills offer refreshing mountain air and sweeping views of the town below.
+              </p>
+            </div>
+          </article>
 
-        <article class="card">
-          <img src="images/dessie-church.jpg" alt="Historic round church in Dessie">
-          <h3>Historic Churches</h3>
-          <p>
-            Historic churches such as Betä Śəllase and Enda Mädḫane ʿAläm stand on scenic hilltops and reflect traditional Ethiopian Orthodox architecture and Wollo heritage.
-          </p>
-        </article>
-
+          <article class="card">
+            <img src="images/dessie-church.jpg" alt="Traditional round church in Dessie">
+            <div class="card-body">
+              <span class="card-tag">Heritage</span>
+              <h3>Historic Churches</h3>
+              <p>
+                Churches such as Betä Śəllase and Enda Mädḫane ʿAläm rest on peaceful hilltops and preserve traditional Ethiopian Orthodox architecture and Wollo history.
+              </p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Culture Section -->
-    <section id="culture" class="section">
-      <h2>Culture, Food &amp; Lifestyle</h2>
-      <div class="culture-flex">
-        <div class="culture-image">
-          <img src="images/dessie-culture.jpg" alt="Traditional Ethiopian dress, spices, and coffee pots in market">
-        </div>
-        <div class="culture-text">
-          <h3>Traditions &amp; Clothing</h3>
-          <p>
-            People in Dessie and South Wollo are well known for hospitality, peaceful community life, and traditional melodies such as <em>tizita</em> and <em>ambasel</em>. During holidays and weddings, many wear traditional white cotton <em>shamma</em> and <em>netela</em> with colorful woven borders.
-          </p>
+    <section id="culture" class="section section-cream">
+      <div class="container">
+        <h2 class="section-heading">Culture, Food &amp; Lifestyle</h2>
+        <div class="two-col">
+          <div class="col-image">
+            <img src="images/dessie-culture.jpg" alt="Traditional Wollo attire, spices, and clay coffee pots in market">
+          </div>
+          <div class="col-text">
+            <h3>Local Traditions &amp; Clothing</h3>
+            <p>
+              Dessie is famous across Ethiopia for Wollo hospitality, community spirit, and soulful traditional music styles like <em>tizita</em> and <em>ambasel</em>. On holidays and special occasions, residents wear handwoven white cotton <em>shamma</em> and <em>netela</em> decorated with colorful woven borders.
+            </p>
 
-          <h3>Food &amp; Daily Life</h3>
-          <p>
-            Local meals center around <em>injera</em> served with tasty stews like <em>doro wat</em>, <em>shiro</em>, and lentils, alongside fresh cottage cheese (<em>ayib</em>). Drinking traditional coffee (<em>buna</em>) from a clay <em>jebena</em>, visiting honey-wine (<em>ṭäǧǧ</em>) houses, and shopping at weekly markets like Säñño Gäbäya are everyday parts of life in Dessie.
-          </p>
+            <h3>Food &amp; Everyday Life</h3>
+            <p>
+              Traditional dishes include <em>injera</em> topped with rich <em>doro wat</em>, spiced <em>shiro</em>, lentil stews, and fresh <em>ayib</em> cheese. Neighbors gather for the traditional <em>buna</em> coffee ceremony roasted with clay <em>jebena</em> pots, visit local honey-wine (<em>ṭäǧǧ</em>) houses, and shop at lively markets like Säñño Gäbäya and Mugad.
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Gallery Section -->
-    <section id="gallery" class="section">
-      <h2>Gallery</h2>
-      <div class="gallery-grid">
+    <section id="gallery" class="section section-white">
+      <div class="container">
+        <h2 class="section-heading">Gallery</h2>
+        <p class="section-subtitle">A glimpse of Dessie’s city streets, mountains, landmarks, and people.</p>
 
-        <figure class="gallery-card">
-          <img src="images/dessie-aerial.jpg" alt="Aerial view of Dessie under green mountains">
-          <figcaption>Aerial view of Dessie and Tosa Ridge</figcaption>
-        </figure>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="images/dessie-piazza.jpg" alt="Dessie city center roundabout and towers">
+            <figcaption>Dessie City Center</figcaption>
+          </figure>
 
-        <figure class="gallery-card">
-          <img src="images/dessie-street.jpg" alt="Busy street with bajaj and shops in Dessie">
-          <figcaption>Daily street life in Dessie</figcaption>
-        </figure>
+          <figure class="gallery-card">
+            <img src="images/dessie-aerial.jpg" alt="Aerial view of Dessie beneath Tosa mountain">
+            <figcaption>Aerial View of Dessie</figcaption>
+          </figure>
 
-        <figure class="gallery-card">
-          <img src="images/dessie-piazza.jpg" alt="Dessie central roundabout">
-          <figcaption>Dessie city center</figcaption>
-        </figure>
+          <figure class="gallery-card">
+            <img src="images/dessie-street.jpg" alt="Busy street with bajaj and shops in Dessie">
+            <figcaption>Daily Street &amp; Market Life</figcaption>
+          </figure>
 
-        <figure class="gallery-card">
-          <img src="images/dessie-hills.jpg" alt="Mountains behind Dessie town">
-          <figcaption>Surrounding highland peaks</figcaption>
-        </figure>
+          <figure class="gallery-card">
+            <img src="images/dessie-hills.jpg" alt="Green highland hills surrounding Dessie">
+            <figcaption>Highland Mountain Ridges</figcaption>
+          </figure>
 
-        <figure class="gallery-card">
-          <img src="images/dessie-church.jpg" alt="Round Ethiopian Orthodox church in Dessie">
-          <figcaption>Traditional round church</figcaption>
-        </figure>
+          <figure class="gallery-card">
+            <img src="images/dessie-church.jpg" alt="Traditional round Ethiopian church in Dessie">
+            <figcaption>Historic Round Church</figcaption>
+          </figure>
 
-        <figure class="gallery-card">
-          <img src="images/dessie-market.jpg" alt="Local fruit vendor and smiling child in market">
-          <figcaption>Friendly market community</figcaption>
-        </figure>
-
+          <figure class="gallery-card">
+            <img src="images/dessie-market.jpg" alt="Fruit vendor and smiling child at Dessie market">
+            <figcaption>Warm Wollo Hospitality</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section contact-box">
-      <h2>Contact Information</h2>
-      <p>If you would like to visit or learn more about Dessie, here is general location information:</p>
-      <ul>
-        <li><strong>City:</strong> Dessie (ደሴ), South Wollo Zone</li>
-        <li><strong>Region:</strong> Amhara Region, Ethiopia</li>
-        <li><strong>Distance from Addis Ababa:</strong> About 400 km north</li>
-        <li><strong>Nearby Airport:</strong> Kombolcha Airport</li>
-        <li><strong>Email:</strong> visitdessie@example.com</li>
-      </ul>
+    <section id="contact" class="section section-tint">
+      <div class="container">
+        <div class="contact-card">
+          <h2 class="section-heading">Contact Information</h2>
+          <p>Planning to visit Dessie or learn more about our hometown? Here are helpful details:</p>
+          <ul class="contact-list">
+            <li><strong>City:</strong> Dessie (ደሴ), South Wollo Zone</li>
+            <li><strong>Region:</strong> Amhara Region, Ethiopia</li>
+            <li><strong>Location:</strong> ~400 km north of Addis Ababa</li>
+            <li><strong>Nearest Airport:</strong> Kombolcha Airport</li>
+            <li><strong>Email:</strong> visitdessie@example.com</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
   </main>
 
   <!-- Simple Footer -->
   <footer>
-    <p>&copy; 2026 Dessie (ደሴ) Hometown Website. All rights reserved.</p>
+    <div class="container">
+      <p>&copy; 2026 Dessie (ደሴ) Hometown Website · South Wollo, Ethiopia</p>
+    </div>
   </footer>
 
 </body>

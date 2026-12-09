@@ -10,10 +10,10 @@ html {
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.6;
-  color: #333333;
-  background-color: #f4f6f4;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  line-height: 1.65;
+  color: #374151;
+  background-color: #f8f7f4;
 }
 
 img {
@@ -21,18 +21,19 @@ img {
   display: block;
 }
 
-/* Center page content */
+/* Shared container width */
 .container {
   width: 90%;
-  max-width: 1050px;
+  max-width: 1080px;
   margin: 0 auto;
 }
 
-/* Navigation bar */
+/* Header & Navigation Bar */
 header {
-  background-color: #1f4e3d;
+  background-color: #1b365d;
   color: #ffffff;
-  padding: 15px 0;
+  padding: 14px 0;
+  border-bottom: 4px solid #e9b44c;
 }
 
 .nav-container {
@@ -40,20 +41,25 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
 }
 
 .site-title {
   font-size: 22px;
   font-weight: bold;
-  color: #f4c430;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.site-title span {
+  color: #e9b44c;
 }
 
 nav ul {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 18px;
+  gap: 8px;
 }
 
 nav a {
@@ -61,194 +67,322 @@ nav a {
   text-decoration: none;
   font-size: 15px;
   font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 5px;
+  transition: background-color 0.2s, color 0.2s;
 }
 
 nav a:hover {
-  color: #f4c430;
+  background-color: #e9b44c;
+  color: #1b365d;
 }
 
-/* Hero section */
+/* Hero Section with Clear Dessie City Image */
 .hero {
-  background-image: url("images/dessie-aerial.jpg");
+  background-image: url("images/dessie-piazza.jpg");
   background-size: cover;
   background-position: center;
-  text-align: center;
   color: #ffffff;
+  text-align: center;
+}
+
+.hero-overlay {
+  background: linear-gradient(rgba(27, 54, 93, 0.52), rgba(27, 54, 93, 0.72));
+  padding: 110px 20px;
 }
 
 .hero-box {
-  background-color: rgba(0, 0, 0, 0.5);
-  padding: 100px 20px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: #e9b44c;
+  color: #1b365d;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 14px;
 }
 
 .hero h1 {
-  font-size: 42px;
-  margin-bottom: 10px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 46px;
+  margin-bottom: 12px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
-.hero p {
+.hero-text {
   font-size: 18px;
-  margin-bottom: 22px;
+  margin-bottom: 24px;
+  color: #f3f4f6;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .btn {
   display: inline-block;
-  background-color: #f4c430;
-  color: #1f4e3d;
-  padding: 10px 24px;
+  padding: 11px 24px;
   text-decoration: none;
   font-weight: bold;
-  border-radius: 5px;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: background-color 0.2s, transform 0.2s;
 }
 
 .btn:hover {
-  background-color: #e0b020;
+  transform: translateY(-2px);
 }
 
-/* General section styling */
+.btn-primary {
+  background-color: #b8503c;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #9a402f;
+}
+
+.btn-outline {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.btn-outline:hover {
+  background-color: #ffffff;
+  color: #1b365d;
+}
+
+/* Quick City Facts Strip */
+.facts-bar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 22px 0;
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  text-align: center;
+}
+
+.fact-item {
+  padding: 10px;
+  border-top: 3px solid #e9b44c;
+  background-color: #fdfbf7;
+  border-radius: 6px;
+}
+
+.fact-item strong {
+  display: block;
+  font-size: 20px;
+  color: #1b365d;
+}
+
+.fact-item span {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Alternating Section Backgrounds */
 .section {
-  padding: 45px 0;
+  padding: 58px 0;
 }
 
-.section h2 {
-  font-size: 28px;
-  color: #1f4e3d;
-  margin-bottom: 20px;
-  border-bottom: 3px solid #f4c430;
-  display: inline-block;
-  padding-bottom: 4px;
+.section-white {
+  background-color: #ffffff;
 }
 
-/* About Dessie & Culture two-column layout */
-.about-flex,
-.culture-flex {
+.section-tint {
+  background-color: #eef2f6;
+}
+
+.section-cream {
+  background-color: #fdf7ea;
+}
+
+.section-heading {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+  color: #1b365d;
+  margin-bottom: 12px;
+  padding-left: 12px;
+  border-left: 5px solid #b8503c;
+}
+
+.section-subtitle {
+  margin-bottom: 26px;
+  color: #4b5563;
+}
+
+/* Two-Column Layout (About & Culture) */
+.two-col {
   display: flex;
-  gap: 25px;
+  gap: 32px;
   align-items: center;
+  margin-top: 18px;
 }
 
-.about-text,
-.culture-text {
+.col-text {
   flex: 1;
 }
 
-.about-text p,
-.culture-text p {
+.col-text h3 {
+  color: #1b365d;
+  margin-top: 14px;
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.col-text h3:first-child {
+  margin-top: 0;
+}
+
+.col-text p {
   margin-bottom: 12px;
 }
 
-.culture-text h3 {
-  color: #1f4e3d;
-  margin-top: 12px;
-  margin-bottom: 6px;
-}
-
-.about-image,
-.culture-image {
+.col-image {
   flex: 1;
 }
 
-.about-image img,
-.culture-image img {
-  border-radius: 8px;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+.col-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(27, 54, 93, 0.14);
 }
 
-/* Tourist Attractions cards */
+/* Tourist Attraction Cards */
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 22px;
 }
 
 .card {
   background-color: #ffffff;
-  border-radius: 8px;
-  padding: 16px;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(27, 54, 93, 0.08);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
 }
 
 .card img {
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
-  border-radius: 6px;
-  margin-bottom: 12px;
-}
-
-.card h3 {
-  color: #1f4e3d;
-  margin-bottom: 8px;
-}
-
-/* Gallery grid */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-
-.gallery-card {
-  background-color: #ffffff;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
-}
-
-.gallery-card img {
   width: 100%;
   height: 200px;
   object-fit: cover;
 }
 
+.card-body {
+  padding: 18px;
+}
+
+.card-tag {
+  display: inline-block;
+  background-color: #fdf7ea;
+  color: #b8503c;
+  border: 1px solid #e9b44c;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 15px;
+  margin-bottom: 8px;
+}
+
+.card h3 {
+  color: #1b365d;
+  margin-bottom: 8px;
+  font-size: 19px;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 10px rgba(27, 54, 93, 0.08);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
 .gallery-card figcaption {
-  padding: 10px;
+  padding: 12px;
   text-align: center;
   font-size: 14px;
   font-weight: bold;
-  color: #1f4e3d;
+  color: #1b365d;
+  background-color: #fdf7ea;
 }
 
-/* Contact section */
-.contact-box {
+/* Contact Card */
+.contact-card {
   background-color: #ffffff;
   padding: 30px;
-  border-radius: 8px;
-  margin-bottom: 35px;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  border-left: 6px solid #e9b44c;
+  box-shadow: 0 4px 12px rgba(27, 54, 93, 0.08);
 }
 
-.contact-box ul {
+.contact-list {
   list-style: none;
-  margin-top: 12px;
+  margin-top: 14px;
 }
 
-.contact-box li {
+.contact-list li {
   margin-bottom: 8px;
 }
 
 /* Footer */
 footer {
-  background-color: #1f4e3d;
+  background-color: #1b365d;
   color: #ffffff;
   text-align: center;
-  padding: 18px 10px;
+  padding: 20px 10px;
+  border-top: 4px solid #e9b44c;
   font-size: 14px;
 }
 
-/* Responsive styles for tablets and mobile */
+/* Responsive Design for Tablets */
 @media (max-width: 850px) {
+  .facts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .cards,
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .about-flex,
-  .culture-flex {
+  .two-col {
     flex-direction: column;
   }
 }
 
+/* Responsive Design for Mobile Phones */
 @media (max-width: 600px) {
   .nav-container {
     flex-direction: column;
@@ -257,17 +391,18 @@ footer {
 
   nav ul {
     justify-content: center;
-    gap: 12px;
+    gap: 6px;
   }
 
-  .hero-box {
-    padding: 65px 15px;
+  .hero-overlay {
+    padding: 72px 15px;
   }
 
   .hero h1 {
-    font-size: 30px;
+    font-size: 32px;
   }
 
+  .facts-grid,
   .cards,
   .gallery-grid {
     grid-template-columns: 1fr;
