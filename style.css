@@ -1,4 +1,6 @@
-/* Basic page reset */
+/* =========================================================
+   BASIC RESET & GLOBAL STYLES
+   ========================================================= */
 * {
   margin: 0;
   padding: 0;
@@ -10,10 +12,10 @@ html {
 }
 
 body {
-  font-family: "Segoe UI", -apple-system, Arial, Helvetica, sans-serif;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
   line-height: 1.6;
-  color: #4b5563;
-  background-color: #f4f4f1;
+  color: #1f2937;
+  background-color: #ffffff;
 }
 
 img {
@@ -21,14 +23,16 @@ img {
   display: block;
 }
 
-/* Shared centered container */
+/* Shared container to keep content centered */
 .container {
   width: 90%;
   max-width: 1100px;
   margin: 0 auto;
 }
 
-/* ==================== HERO & HEADER ==================== */
+/* =========================================================
+   SECTION 1: HERO AND TRANSPARENT GLASS NAVIGATION
+   ========================================================= */
 .hero {
   background-image: url("images/dessie-piazza.jpg");
   background-size: cover;
@@ -39,20 +43,22 @@ img {
 .hero-overlay {
   background: linear-gradient(
     to bottom,
-    rgba(20, 22, 24, 0.58) 0%,
-    rgba(20, 22, 24, 0.35) 45%,
-    rgba(20, 22, 24, 0.72) 100%
+    rgba(15, 35, 66, 0.55),
+    rgba(15, 35, 66, 0.38),
+    rgba(15, 35, 66, 0.72)
   );
-  padding-bottom: 42px;
+  padding-bottom: 36px;
 }
 
-/* Transparent top navigation inside hero */
-header {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
-  padding: 18px 0;
+/* Transparent glass navigation bar */
+.navbar {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 16px 0;
 }
 
-.nav-container {
+.nav-content {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -60,155 +66,122 @@ header {
   gap: 14px;
 }
 
-.brand-group {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.site-title {
-  font-size: 20px;
-  font-weight: 700;
+.logo {
+  font-size: 21px;
+  font-weight: bold;
   color: #ffffff;
   text-decoration: none;
-  transition: color 0.2s;
 }
 
-.site-title:hover {
-  color: #e5e7eb;
+.logo:hover {
+  color: #e2e8f0;
 }
 
-.brand-divider {
-  color: rgba(255, 255, 255, 0.4);
-}
-
-.brand-location {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.85);
-}
-
-nav ul {
+.nav-links {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 22px;
+  gap: 24px;
 }
 
-nav a {
-  color: rgba(255, 255, 255, 0.92);
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 500;
-  transition: color 0.2s;
-}
-
-/* Hover effect strictly on text */
-nav a:hover {
+.nav-links a {
   color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Hover effect strictly on the text */
+.nav-links a:hover {
+  color: #cbd5e1;
   text-decoration: underline;
 }
 
-/* Hero text & frosted bar */
-.hero-main {
-  padding-top: 90px;
+/* Hero text area */
+.hero-body {
+  padding-top: 68px;
 }
 
-.hero-text-box {
+.hero-text {
   max-width: 680px;
-  margin-bottom: 56px;
+  margin-bottom: 42px;
 }
 
-.hero-text-box h1 {
-  font-size: 54px;
+.hero-text h1 {
+  font-size: 52px;
   font-weight: 700;
-  letter-spacing: -1px;
-  line-height: 1.08;
+  line-height: 1.1;
   margin-bottom: 12px;
 }
 
-.hero-text-box p {
+.hero-text p {
   font-size: 18px;
-  color: rgba(255, 255, 255, 0.92);
+  color: #f1f5f9;
 }
 
-.hero-glass-bar {
+/* =========================================================
+   SECTION 2: GLASS-EFFECT INFORMATION BAR
+   ========================================================= */
+.glass-panel {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 16px;
-  background-color: rgba(24, 26, 28, 0.62);
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  gap: 14px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 12px;
   padding: 14px 18px;
 }
 
 .glass-item {
   flex: 1;
-  min-width: 140px;
+  min-width: 150px;
   padding-right: 12px;
-  border-right: 1px solid rgba(255, 255, 255, 0.2);
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 .glass-item:last-of-type {
   border-right: none;
 }
 
-.glass-label {
+.glass-title {
   display: block;
-  font-size: 12px;
-  color: rgba(255, 255, 255, 0.72);
-}
-
-.glass-item strong {
-  font-size: 14px;
+  font-size: 13px;
+  font-weight: bold;
   color: #ffffff;
 }
 
-/* Buttons */
-.btn {
+.glass-sub {
+  font-size: 13px;
+  color: #e2e8f0;
+}
+
+.glass-button {
   display: inline-block;
+  background-color: #ffffff;
+  color: #0f2342;
   padding: 11px 22px;
-  border-radius: 30px;
+  border-radius: 25px;
   text-decoration: none;
   font-size: 14px;
-  font-weight: 600;
-  transition: color 0.2s, background-color 0.2s;
+  font-weight: bold;
 }
 
-.btn-white {
+.glass-button:hover {
+  color: #1e40af;
+}
+
+/* =========================================================
+   SECTION 3: DISCOVER DESSIE (White Background)
+   ========================================================= */
+.discover-section {
   background-color: #ffffff;
-  color: #141517;
+  padding: 54px 0 64px;
 }
 
-.btn-white:hover {
-  background-color: #e9e9e5;
-}
-
-.btn-dark {
-  background-color: #141517;
-  color: #ffffff;
-}
-
-.btn-dark:hover {
-  background-color: #2f3237;
-}
-
-/* ==================== SHARED SECTIONS ==================== */
-.section {
-  padding: 52px 0;
-}
-
-.left-heading {
-  font-size: 32px;
-  font-weight: 700;
-  letter-spacing: -0.5px;
-  color: #141517;
-  margin-bottom: 22px;
-}
-
-/* Mini Highlight Strip */
-.mini-highlights {
+.top-highlights {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -218,400 +191,402 @@ nav a:hover {
   margin-bottom: 24px;
 }
 
-/* Centered Statement Heading + Divider */
-.statement-header {
+.center-header {
   text-align: center;
   margin-bottom: 42px;
 }
 
-.statement-header h2 {
+.center-header h2 {
   font-size: 38px;
-  font-weight: 700;
-  letter-spacing: -0.8px;
-  color: #141517;
+  color: #0f2342;
   margin-bottom: 14px;
 }
 
-.line-divider {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 240px;
-  height: 1px;
-  background-color: #d4d4cf;
+.short-line {
+  width: 90px;
+  height: 3px;
+  background-color: #0f2342;
   margin: 0 auto;
+  border-radius: 2px;
 }
 
-.line-divider span {
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  border: 2px solid #5f7a8a;
-  background-color: #f4f4f1;
-}
-
-/* ==================== ABOUT SHOWCASE & 3 TALL CARDS ==================== */
-.about-showcase {
+/* Left text + right 3 image cards */
+.discover-layout {
   display: flex;
   gap: 34px;
   align-items: center;
 }
 
-.about-copy {
+.discover-intro {
   flex: 1;
 }
 
-.about-copy h3 {
+.discover-intro h3 {
   font-size: 24px;
-  color: #141517;
+  color: #0f2342;
   margin-bottom: 12px;
 }
 
-.about-copy p {
+.discover-intro p {
   font-size: 15px;
-  margin-bottom: 14px;
+  color: #4b5563;
+  margin-bottom: 20px;
 }
 
-.about-copy .btn {
-  margin-top: 6px;
+.navy-button {
+  display: inline-block;
+  background-color: #0f2342;
+  color: #ffffff;
+  padding: 11px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
 }
 
-.tall-cards {
+.navy-button:hover {
+  color: #cbd5e1;
+}
+
+.aspect-cards {
   flex: 1.9;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
 
-.tall-card {
+.aspect-card {
   position: relative;
+  height: 270px;
   border-radius: 12px;
   overflow: hidden;
-  height: 270px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-.tall-card img {
+.aspect-card img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.tall-card-title {
+.aspect-caption {
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
-  padding: 28px 14px 12px;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent);
+  padding: 26px 14px 12px;
+  background: linear-gradient(to top, rgba(15, 35, 66, 0.85), transparent);
   color: #ffffff;
-  font-size: 15px;
-  font-weight: 600;
 }
 
-/* ==================== TOURIST ATTRACTIONS ==================== */
-.overview-bar {
+.aspect-caption h4 {
+  font-size: 15px;
+  margin-bottom: 2px;
+}
+
+.aspect-caption p {
+  font-size: 12px;
+  color: #e2e8f0;
+}
+
+/* =========================================================
+   SECTION 4: EXPLORE DESSIE (Light Gray Background)
+   ========================================================= */
+.explore-section {
+  background-color: #f4f6f9;
+  padding: 60px 0;
+}
+
+.explore-header {
+  margin-bottom: 22px;
+}
+
+.explore-header h2 {
+  font-size: 34px;
+  color: #0f2342;
+  margin-bottom: 6px;
+}
+
+.explore-header p {
+  font-size: 16px;
+  color: #4b5563;
+}
+
+/* Static horizontal visual information bar */
+.info-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 14px;
   background-color: #ffffff;
-  border: 1px solid #e4e4e0;
+  border: 1px solid #e2e8f0;
   border-radius: 12px;
   padding: 16px 20px;
-  margin-bottom: 24px;
+  margin-bottom: 26px;
 }
 
-.overview-item {
+.info-bar-item {
   flex: 1;
   min-width: 140px;
   padding-right: 12px;
-  border-right: 1px solid #e5e7eb;
+  border-right: 1px solid #e2e8f0;
 }
 
-.overview-item:last-of-type {
+.info-bar-item:last-of-type {
   border-right: none;
 }
 
-.overview-label {
+.info-label {
   display: block;
   font-size: 12px;
-  color: #8d9296;
+  color: #64748b;
 }
 
-.overview-item strong {
+.info-bar-item strong {
   font-size: 14px;
-  color: #141517;
+  color: #0f2342;
 }
 
-/* 3 White Landmark Cards */
-.place-cards {
+/* 3-Column Destination Cards */
+.destination-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 22px;
 }
 
-.place-card {
+.destination-card {
   background-color: #ffffff;
-  border: 1px solid #e4e4e0;
-  border-radius: 14px;
-  padding: 16px;
-  display: flex;
-  flex-direction: column;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(15, 35, 66, 0.06);
 }
 
-.place-card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.place-card-top h3 {
-  font-size: 18px;
-  color: #141517;
-  transition: color 0.2s;
-}
-
-/* Hover effect on title text */
-.place-card-top h3:hover {
-  color: #8c5a2b;
-}
-
-.place-sub {
-  font-size: 13px;
-  color: #8d9296;
-}
-
-.status-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 11px;
-  font-weight: 600;
-  padding: 4px 10px;
-  border-radius: 20px;
-  white-space: nowrap;
-}
-
-.dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-}
-
-.pill-green {
-  background-color: #ebf5ee;
-  color: #25643d;
-}
-
-.pill-green .dot {
-  background-color: #2e854e;
-}
-
-.pill-amber {
-  background-color: #faf3dc;
-  color: #8a6213;
-}
-
-.pill-amber .dot {
-  background-color: #c88a1e;
-}
-
-.place-card img {
+.destination-card img {
   width: 100%;
-  height: 180px;
+  height: 195px;
   object-fit: cover;
-  border-radius: 10px;
-  margin-bottom: 12px;
 }
 
-.place-desc {
-  font-size: 14px;
-  color: #4b5563;
-  margin-bottom: 14px;
-  flex: 1;
+.card-content {
+  padding: 18px;
 }
 
-.place-meta {
-  display: flex;
-  justify-content: space-between;
+.card-category {
+  display: block;
   font-size: 12px;
-  color: #8d9296;
-  border-top: 1px solid #eeeeea;
-  padding-top: 10px;
-}
-
-/* ==================== CULTURE SECTION ==================== */
-.culture-panel {
-  display: flex;
-  gap: 28px;
-  align-items: center;
-  background-color: #ffffff;
-  border: 1px solid #e4e4e0;
-  border-radius: 14px;
-  padding: 22px;
-}
-
-.culture-image {
-  flex: 1;
-}
-
-.culture-image img {
-  width: 100%;
-  border-radius: 10px;
-}
-
-.culture-details {
-  flex: 1.25;
-}
-
-.culture-block {
-  margin-bottom: 18px;
-}
-
-.culture-block:last-child {
-  margin-bottom: 0;
-}
-
-.culture-block h3 {
-  font-size: 18px;
-  color: #141517;
+  font-weight: bold;
+  color: #64748b;
   margin-bottom: 6px;
 }
 
-.culture-block p {
-  font-size: 15px;
-}
-
-/* ==================== GALLERY SECTION ==================== */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.gallery-card {
-  background-color: #ffffff;
-  border: 1px solid #e4e4e0;
-  border-radius: 12px;
-  overflow: hidden;
-}
-
-.gallery-card img {
-  width: 100%;
-  height: 205px;
-  object-fit: cover;
-}
-
-.gallery-card figcaption {
-  padding: 12px 14px;
-  font-size: 14px;
-  font-weight: 600;
-  color: #141517;
-  transition: color 0.2s;
-}
-
-/* Hover effect on caption text */
-.gallery-card figcaption:hover {
-  color: #8c5a2b;
-}
-
-/* ==================== CONTACT & FOOTER ==================== */
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-
-.contact-card {
-  background-color: #ffffff;
-  border: 1px solid #e4e4e0;
-  border-radius: 14px;
-  padding: 24px;
-}
-
-.contact-card h3 {
-  font-size: 18px;
-  color: #141517;
-  margin-bottom: 12px;
-}
-
-.contact-card ul {
-  list-style: none;
-}
-
-.contact-card li {
-  font-size: 15px;
+.card-content h3 {
+  font-size: 19px;
+  color: #0f2342;
   margin-bottom: 8px;
 }
 
-footer {
-  background-color: #141517;
-  color: #d1d5db;
-  text-align: center;
-  padding: 24px 15px;
-  font-size: 14px;
-  margin-top: 20px;
+/* Hover effect on card heading text */
+.card-content h3:hover {
+  color: #2563eb;
 }
 
-/* ==================== RESPONSIVE DESIGN ==================== */
+.card-content p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* =========================================================
+   SECTION 5: ABOUT DESSIE & CULTURE
+   ========================================================= */
+.about-section {
+  background-color: #ffffff;
+  padding: 64px 0;
+}
+
+.two-column {
+  display: flex;
+  gap: 36px;
+  align-items: center;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(15, 35, 66, 0.12);
+}
+
+.about-text {
+  flex: 1.15;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  color: #0f2342;
+  margin-bottom: 14px;
+}
+
+.about-text p {
+  font-size: 15px;
+  color: #4b5563;
+  margin-bottom: 14px;
+}
+
+.culture-panel {
+  background: rgba(244, 246, 249, 0.85);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 16px;
+}
+
+.culture-panel h3 {
+  font-size: 18px;
+  color: #0f2342;
+  margin-bottom: 6px;
+}
+
+.culture-panel p {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   SECTION 6: DARK NAVY FOOTER
+   ========================================================= */
+.site-footer {
+  background-color: #0f2342;
+  color: #ffffff;
+  padding-top: 44px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  padding-bottom: 32px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.footer-col p {
+  font-size: 14px;
+  color: #cbd5e1;
+  margin-bottom: 6px;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  padding: 16px 10px;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN (TABLET & MOBILE)
+   ========================================================= */
 @media (max-width: 900px) {
-  .about-showcase,
-  .culture-panel {
+  .discover-layout,
+  .two-column {
     flex-direction: column;
   }
 
-  .place-cards,
-  .gallery-grid {
+  .destination-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
   .glass-item,
-  .overview-item {
+  .info-bar-item {
     border-right: none;
     min-width: 45%;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 600px) {
-  .nav-container {
+  .nav-content {
     flex-direction: column;
     text-align: center;
   }
 
-  .brand-group {
-    justify-content: center;
-  }
-
-  nav ul {
+  .nav-links {
     justify-content: center;
     gap: 14px;
   }
 
-  .hero-main {
-    padding-top: 48px;
+  .hero-body {
+    padding-top: 38px;
   }
 
-  .hero-text-box h1 {
+  .hero-text h1 {
     font-size: 36px;
   }
 
-  .statement-header h2 {
+  .center-header h2 {
     font-size: 28px;
   }
 
-  .tall-cards,
-  .place-cards,
-  .gallery-grid,
-  .contact-grid {
+  .aspect-cards,
+  .destination-grid {
     grid-template-columns: 1fr;
   }
 
+  .glass-panel,
+  .info-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
   .glass-item,
-  .overview-item {
+  .info-bar-item {
     min-width: 100%;
+    padding-right: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .info-bar-item {
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .glass-item:last-of-type,
+  .info-bar-item:last-of-type {
+    border-bottom: none;
+  }
+
+  .glass-button,
+  .navy-button {
+    text-align: center;
   }
 }
