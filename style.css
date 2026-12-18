@@ -96,6 +96,27 @@ img {
   background-color: #172b22;
 }
 
+/* Mobile burger button (hidden on desktop) */
+.menu-toggle {
+  display: none;
+}
+
+.burger-btn {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.burger-btn span {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background-color: #213b30;
+  border-radius: 2px;
+}
+
 /* =========================================================
    HERO BANNER
    ========================================================= */
@@ -553,17 +574,44 @@ img {
   }
 }
 
-@media (max-width: 600px) {
-  .header-flex {
-    flex-direction: column;
-    text-align: center;
+@media (max-width: 768px) {
+  .burger-btn {
+    display: flex;
+  }
+
+  .header-cta {
+    display: none;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+  }
+
+  .menu-toggle:checked ~ .main-nav {
+    display: block;
   }
 
   .nav-links {
-    justify-content: center;
-    gap: 14px;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 10px;
+    padding-top: 6px;
+    border-top: 1px solid #e5e0d5;
   }
 
+  .nav-links a {
+    display: block;
+    padding: 10px 4px;
+    border-bottom: 1px solid #f0ece3;
+  }
+
+  .nav-links li:last-child a {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 600px) {
   .hero-overlay {
     padding: 64px 15px 86px;
   }
